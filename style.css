@@ -1,0 +1,102 @@
+/* Palette: Beige, Tan, and Brown */
+:root {
+    --bg-color: #faf9f6;        /* Off-white/Cream */
+    --top-bar-bg: #5d4037;      /* Deep Brown */
+    --accent-color: #d2b48c;    /* Tan */
+    --text-color: #3e2723;      /* Darker Brown */
+    --card-bg: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Top Bar Styling */
+.top-bar {
+    width: 100%;
+    background-color: var(--top-bar-bg);
+    color: #f5f5dc;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Main Container */
+.container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 { margin-bottom: 5px; }
+h2 { font-weight: 300; margin-bottom: 30px; }
+
+/* Buttons */
+button {
+    padding: 12px 24px;
+    font-size: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: var(--accent-color);
+    color: white;
+}
+
+button:hover {
+    filter: brightness(90%);
+    transform: translateY(-1px);
+}
+
+.btn-secondary { background-color: #8d6e63; }
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid var(--top-bar-bg);
+    color: var(--top-bar-bg);
+}
+
+/* Content Div Decoration */
+.hidden { display: none; }
+
+.card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    margin-top: 20px;
+    max-width: 400px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 5px solid #f5f5dc;
+}
+
+#description {
+    font-style: italic;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
